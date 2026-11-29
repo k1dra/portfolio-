@@ -23,8 +23,8 @@
             <img src="images/profile.jpg" alt="Profile photo of Kidus Girma" width="150">
             <figcaption>Kidus Girma — Software Engineering Student</figcaption>
         </figure>
-        <p>Software Engineering student and aspiring web developer.</p>
-        <button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+        <p class="tagline">Software Engineering student and aspiring web developer.</p>
+        <button class="btn" type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
         <dialog id="hireDialog">
             <h2>Available for internships</h2>
             <p>I am available for internships and freelance web projects from June 2027.</p>
@@ -137,14 +137,14 @@
         <section id="projects">
             <h2>Projects</h2>
 
-            <article>
+            <article class="card">
                 <h3>Tic-Tac-Toe Game</h3>
                 <img src="images/project-tic-tac-toe-game.png"
                     alt="Screenshot of the C++ Tic-Tac-Toe game board in the terminal" width="400" height="250">
                 <p>A C++ console-based Tic-Tac-Toe game featuring interactive player turns and win validation.</p>
             </article>
 
-            <article>
+            <article class="card">
                 <h3>Small banking system</h3>
                 <img src="images/banking-system.png" alt="Screenshot of the library system console program" width="400"
                     height="250">
@@ -153,7 +153,7 @@
                     checking real-time balances.</p>
             </article>
 
-            <article>
+            <article class="card">
                 <h3>My First Program</h3>
                 <p>The first thing I wrote was <code>print("Hello, World!")</code>.
                     Later I wrote this loop:</p>
@@ -321,8 +321,8 @@
                     <label for="message">Message:</label><br>
                     <textarea id="message" name="message" rows="6" cols="40" required></textarea>
                 </fieldset>
-                <button type="submit">Send Message</button>
-                <button type="reset">Clear</button>
+                <button class="btn" type="submit">Send Message</button>
+                <button class="btn btn-secondary" type="reset">Clear</button>
 
             </form>
         </section>
