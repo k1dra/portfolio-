@@ -18,20 +18,22 @@
 <body>
     <header id="top">
         <canvas id="logo" width="120" height="120">Kidus Girma logo</canvas>
-        <h1>Kidus Girma</h1>
         <figure>
             <img src="images/profile.jpg" alt="Profile photo of Kidus Girma" width="150">
             <figcaption>Kidus Girma — Software Engineering Student</figcaption>
         </figure>
-        <p class="tagline">Software Engineering student and aspiring web developer.</p>
-        <button class="btn" type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
-        <dialog id="hireDialog">
-            <h2>Available for internships</h2>
-            <p>I am available for internships and freelance web projects from June 2027.</p>
-            <p><a href="#contact">Send me a message</a> or <a href="files/CV - Kidus Girma.pdf" download>download my
-                    CV</a>.</p>
-            <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
-        </dialog>
+        <div class="hero-text">
+            <h1>Kidus Girma</h1>
+            <p class="tagline">Software Engineering student and aspiring web developer.</p>
+            <button class="btn" type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+            <dialog id="hireDialog">
+                <h2>Available for internships</h2>
+                <p>I am available for internships and freelance web projects from June 2027.</p>
+                <p><a href="#contact">Send me a message</a> or <a href="files/CV - Kidus Girma.pdf" download>download my
+                        CV</a>.</p>
+                <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
+            </dialog>
+        </div>
     </header>
     <nav>
         <a href="#about">About</a>
@@ -236,12 +238,14 @@ for i in range(3):
         <section id="contact">
             <h2>Contact</h2>
             <p>Address:<br>Addis Ababa, <br>Ethiopia</p>
-            <p>Email: <a href="mailto:kidrag88@gmail.com">kidrag88@gmail.com</a></p>
-            <p>Phone: <a href="tel:+251980481768">+251&nbsp;9804&nbsp;81768</a></p>
-            <p>GitHub: <a href="https://github.com/k1dra" target="_blank">Visit my GitHub</a></p>
-            <p>LinkedIn: <a href="https://www.linkedin.com/in/kidus-girma" target="_blank">Visit my LinkedIn</a></p>
-            <p><a href="files/CV - Kidus Girma.pdf" download>Download my Resume (<abbr
-                        title="Curriculum Vitae">CV</abbr>) (PDF)</a></p>
+            <div class="contact-links">
+                <p>Email: <a href="mailto:kidrag88@gmail.com">kidrag88@gmail.com</a></p>
+                <p>Phone: <a href="tel:+251980481768">+251&nbsp;9804&nbsp;81768</a></p>
+                <p>GitHub: <a href="https://github.com/k1dra" target="_blank">Visit my GitHub</a></p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/kidus-girma" target="_blank">Visit my LinkedIn</a></p>
+                <p><a href="files/CV - Kidus Girma.pdf" download>Download my Resume (<abbr
+                            title="Curriculum Vitae">CV</abbr>) (PDF)</a></p>
+            </div>
 
             <h3>Connect with me</h3>
             <img src="images/connect-banner.png" usemap="#connectmap" alt="Connect banner: GitHub, LinkedIn, Email"

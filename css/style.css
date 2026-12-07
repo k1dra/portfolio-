@@ -32,6 +32,12 @@ main {
 }
 
 header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
     text-align: center;
     padding: 2rem 1rem;
     background-image: url("../images/pattern.png"),
@@ -69,6 +75,10 @@ header .btn:hover {
 }
 
 footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
     text-align: center;
     padding: 1.5rem 1rem;
     margin-top: 3rem;
@@ -80,7 +90,7 @@ footer {
 #logo,
 header img {
     display: block;
-    margin: 0 auto 1rem;
+    margin: 0;
 }
 
 header img {
@@ -383,6 +393,9 @@ pre {
 
 /* ---------- Lab 22: Position, z-index, centring ---------- */
 body > nav {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
     position: sticky;
     top: 0;
     background-color: #0b2d55;
@@ -429,5 +442,38 @@ a.back-to-top {
     background-color: white;
     border: 1px solid #d5dde8;
     text-align: center;
+}
+
+/* ---------- Lab 23: Flexbox ---------- */
+.hero-text,
+.hero-text h1,
+.hero-text .tagline {
+    text-align: left;
+}
+
+.hero-text h1 {
+    margin: 0 0 0.5rem;
+}
+
+header figure {
+    margin: 0;
+    width: 150px;
+}
+
+footer p {
+    margin: 0.25rem 0;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.contact-links p {
+    margin: 0;
+    padding: 0.4rem 0.8rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
 }
 
